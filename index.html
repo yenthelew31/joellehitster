@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hitster QR (Spotify)</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="app">
+    <!-- Startscherm -->
+    <div id="start-screen" class="screen active">
+      <h1>🎵 Hitster QR 🎵</h1>
+      <button id="start-btn">Scan een kaartje</button>
+    </div>
+
+    <!-- Scan-scherm -->
+    <div id="scan-screen" class="screen">
+      <div id="camera-container">
+        <video id="preview" autoplay playsinline></video>
+      </div>
+      <p>Richt je camera op een Spotify QR-code</p>
+      <button id="stop-scan">Stop</button>
+    </div>
+
+    <!-- Mystery-scherm -->
+    <div id="mystery-screen" class="screen">
+      <h2>🎶 Nummer klaar om te spelen! 🎶</h2>
+      <div class="disco-ball"></div>
+      <button id="play-song">Open in Spotify</button>
+      <button id="back-btn">Scan opnieuw</button>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/html5-qrcode"></script>
+  <script src="script.js"></script>
+</body>
+</html>
